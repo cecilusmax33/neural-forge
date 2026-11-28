@@ -56,6 +56,47 @@ Total archive size: 5,957,605 bytes (~5.7 MB) across the 6 files.
   two versions and download any old one.
 - The `archive/` folder stays as the record — it is not the code.
 
+## Visual overview
+
+### Project layout
+
+```mermaid
+flowchart TD
+    ROOT["neural-forge repository"] --> ARCHIVE["archive/ - frozen page saves"]
+    ARCHIVE --> V35["Neural Forge V3.5 - Jun 7 2026"]
+    ARCHIVE --> V4["Neural Forge V4 and V4.o - Jun 7 2026"]
+    ARCHIVE --> ARENA["Neural Arena and Battle Arena - Jun 7 2026"]
+    ARCHIVE --> V3["NerualForge V3 - Jun 20 2026"]
+    ROOT --> FUTURE["Future - AI Studio source exports land here with version tags"]
+    SPLIT["PromptArchitect and PromptForge builds"] --> PF["cecilusmax33/PromptForge - split out Nov 15 2026"]
+```
+
+### Mindmap
+
+```mermaid
+mindmap
+  root((NeuralForge))
+    What it is
+      Prompt-engineering workbench
+      App-building experiments
+    Archive
+      Gemini share page saves
+      Ordered by save date
+      Version labels predate saves
+    Lineage
+      V3.5 and V4 - Jun 2026
+      Arena builds
+      V3 - Jun 20 2026
+    Next
+      Source exports
+      Version tags and releases
+```
+
+### Screenshots and artwork
+
+This repository is an archive of frozen page saves (.mhtml/.mht), not screenshots - each file in `archive/` is a complete saved page that can be opened in a browser. No separate UI screenshots are stored here; the saved pages themselves are the visual record.
+
+
 ## Next step
 
 Export the real source zips from AI Studio for whichever version is current,
